@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /tool/
+Disallow: /opt/
+
+Sitemap: https://kcc-ilsan.kr/sitemap.xml
